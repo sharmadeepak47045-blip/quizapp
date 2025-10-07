@@ -38,24 +38,26 @@ const Quiz = () => {
         setReslut(true)
         return 0;
       }
-    if (lock === true) {
-      setIndex(++index);
-      setQuestion(data[index])
-      setLock(false)
-      option_array.map((option) => {
-        option.current.classList.remove("correct");
-        return null;
-      })
-    }
+
+    setIndex(++index);
+    setQuestion(data[index])
+    setLock(false)
+    option_array.map((option) => {
+      option.current.classList.remove("correct");
+      option.current.classList.remove("wrong");
+
+      return null;
+    })
+
 
   }
-   const reset=()=>{
-     setIndex(0)
-     setQuestion(data[0])
-     setScore(0)
-     setLock (false)
-     setReslut(false)
-   }
+  const reset = () => {
+    setIndex(0)
+    setQuestion(data[0])
+    setScore(0)
+    setLock(false)
+    setReslut(false)
+  }
   return (
     <div className='contanier'>
       <h1>Quiz App</h1>
