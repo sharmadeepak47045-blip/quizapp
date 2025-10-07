@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react'
 import './Quiz.css'
-import { data } from './Data';
+import { data } from './data';
 
 const Quiz = () => {
 
