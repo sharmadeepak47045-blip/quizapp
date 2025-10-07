@@ -48,3 +48,12 @@
     font-size:20px;
 
 }
+
+ .correct{
+    background: #dffff2;
+    border-color: #00d397;
+}
+.wrong{
+background: #796411; ;
+border-color: #ff4A4a;
+}
